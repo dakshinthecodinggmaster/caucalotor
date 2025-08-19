@@ -1,28 +1,26 @@
 def add(a,b):
+    return a+b
 
 def sub(a,b):
+    return a-b
 
 def multi(a,b):
+    return a*b
 
 def divide(a,b):
+    return a/b
 
-total=" "
 
-anum=int(input(" Enter the first number  "))
-bnum=int(input("Enter your second number  "))
+a=int(input(" Enter the first number  "))
+b=int(input("Enter your second number  "))
+opreator=input("What opreator do u want   ")
 
-anum and bnum=total
 
-if total==add:
-    return a+b
-    print(add(anum,bnum))
-elif total==sub:
-    return a-b
-    print(sub(anum+bnum))
-elif total==multi
-     return a/b
-    print(divide(anum+bnum))
+if opreator=="+":
+    print(add(a,b))
+elif opreator=="-":
+    print(sub(a,b))
+elif opreator=="*":
+    print(multi(a,b))
 else:
-return a*b
-print(multi(anumb+bnum))
-
+    print(divide(a,b))
